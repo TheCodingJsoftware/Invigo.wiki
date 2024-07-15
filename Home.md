@@ -8,9 +8,11 @@ A database of all components in inventory.
 
 1. Select your components
 2. Right click
-3. Press **Copy to XYZ**.
+3. Press **Add to XYZ**.
 
-This will ensure your component will always have the same information accross all categories except for unit quantity, which is unique to each category.
+This will ensure your component will always have the same information across all categories except for unit quantity, which is unique to each category.
+
+![image](https://github.com/user-attachments/assets/01ca2f31-f530-4ffa-917e-57e73c1c4951)
 
 # Laser Cut Inventory
 
