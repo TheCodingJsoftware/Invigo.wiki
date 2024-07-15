@@ -1,5 +1,3 @@
-# Wiki
-
 ## Components Inventory
 
 A database of all components in inventory.
