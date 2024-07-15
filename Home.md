@@ -61,7 +61,7 @@ Jobs have to be created inside **Job Planner** because assemblies and laser cut 
 You need to load a nest that contains said part to update its information and then the job needs to be run through workspace. Each process (flow tag) in **Settings > Edit Flow Tags** has a **Add to inventory** [(image)](https://github.com/user-attachments/assets/837f4ba3-a6ac-42ca-bb11-278ce9f39c55) and **Remove from inventory** 
 [(image)](https://github.com/user-attachments/assets/26839dfd-54dc-48a7-bb92-4bc2f48db9cd) checkbox which dictates when a laser cut part is added or removed from the inventory.
 
-![image](https://github.com/user-attachments/assets/e3603636-d161-44cb-854e-d602d8055711)
+![image](https://github.com/user-attachments/assets/5228b67c-f556-4714-bd7b-ff3a28ff5210)
 
 ## What are templates used for?
 
