@@ -22,7 +22,9 @@ A database of all laser cut parts in inventory.
 
 1. Select your parts
 2. Right click
-3. Press **Copy to XYZ**.
+3. Press **Add to XYZ**.
+
+![image](https://github.com/user-attachments/assets/9ee80fd0-ce2b-48c8-a41f-26ba3e9d5c5a)
 
 This will ensure your component will always have the same information accross all categories except for unit quantity, which is unique to each category.
 
@@ -32,11 +34,14 @@ This will ensure your component will always have the same information accross al
 
 Look for **Purchase Orders** on the main toolbar, then press **Add Purchase Order Template**
 
+![image](https://github.com/user-attachments/assets/e3d81098-54bb-48a4-a536-b0714b449d85)
+
 You will be prompted to select a .xlsx file.
 
 ## Where are my templates saved?
 
 Look for **Purchase Orders** on the main toolbar, then press **Open Folder**
+![image](https://github.com/user-attachments/assets/d71fb878-3e83-4022-a2f4-6fb020909392)
 
 # Job Planner & Job Quoter
 
@@ -52,9 +57,11 @@ To view a job within Job Quoter the job's status needs to be set to either **Quo
 
 Jobs have to be created inside **Job Planner** because assemblies and laser cut parts need to have a flow tag. Quoting a job is not required provided all laser cut parts already exist in **Laser Cut Inventory**. (If a part does not exist in the inventory, the row will be highlighted with a red color)
 
-## How do I had a laser cut part to laser cut inventory?
+## How does a laser cut part get added to laser cut inventory?
+You need to load a nest that contains said part to update its information and then the job needs to be run through workspace. Each process (flow tag) in **Settings > Edit Flow Tags** has a **Add to inventory** [(image)](https://github.com/user-attachments/assets/837f4ba3-a6ac-42ca-bb11-278ce9f39c55) and **Remove from inventory** 
+[(image)](https://github.com/user-attachments/assets/26839dfd-54dc-48a7-bb92-4bc2f48db9cd) checkbox which dictates when a laser cut part is added or removed from the inventory.
 
-You need to load a nest that contains said part to update its information and then the job needs to be run through workspace. Each process (flow tag) in **Workspace Settings > Edit Flow Tags** has a **Add to inventory** and **Remove from inventory** checkbox which dictates when a laser cut part is added or removed from the inventory.
+![image](https://github.com/user-attachments/assets/e3603636-d161-44cb-854e-d602d8055711)
 
 ## What are templates used for?
 
