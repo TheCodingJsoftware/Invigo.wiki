@@ -68,3 +68,7 @@ You need to load a nest that contains said part to update its information and th
 Typically a job marked as template signifies its ready to be used in **Workspace**; That is, its planned and quoted already.
 
 You can only send a job into workspace if and only if (1) the job is a template and (2) your currently viewing the job.
+
+## How do I add a picture to a component?
+
+Copy the image your clipboard, then select the component you want to add an image to and press Ctrl + V.
